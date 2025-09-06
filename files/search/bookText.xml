@@ -1,0 +1,644 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Search><pages Count="34"><page Index="1"><![CDATA[Faculty of Specific Education
+   Computer Department
+     Mansoura University
+
+            User Interface
+                      Design
+
+                       Dr. Wessam Mohammad Kamal ElSaid
+                      Assistant Professor of Computer Science
+
+                                   Mansoura University
+
+                           2021-2022]]></page><page Index="2"><![CDATA[Chapter 1: Introduction
+
+                                       1]]></page><page Index="3"><![CDATA[Chapter 1: Introduction
+                           Introduction
+
+1.1- An Overview
+The User Interface is one of the most revolutionary
+changes to occur in the evolution of modem computing
+system. In less than 10 years, the expectation of what the
+interaction between human and computer would be like
+was changed from a tense, character oriented system to
+the now more graphics-oriented system. This revolution
+has increased the accessibility and usability of computer
+systems to the general public.
+
+The term "User Interface" originated in the engineering
+environment in the late 1970s. Virtually every one who
+interacted directly with computers had been engineers
+and programmers, but a new kind of users were
+emerging: the non- programming user. These users often
+reacted more negatively to difficulties in dealing with a
+machine. New forms of interaction was needed new
+interfaces, were required attention flowed to "the user
+interface".
+
+                                       2]]></page><page Index="4"><![CDATA[Chapter 1: Introduction
+With the introduction of the Macintosh in1984, Apple
+Computer popularized the user inter-face as it is known
+today. Apple's use interface is now commonly referred to
+as a Graphical User Interface or GUI. The GUI has
+become associated with a common feature set available in
+a number of product offerings. Common features include:
+ Secondary user-input devices. Usually a pointing
+
+      device and typically a mouse.
+ Point and shoot functionality with screen menus
+
+      that appear or disappear under pointing-device-
+      control.
+ Windows that graphically display what the
+      computer is doing.
+ Icons that represent files, directories and other
+      application and system entities.
+ Dialog boxes, button, sliders, check boxes and
+      many other graphical metaphors that let the
+      programmer and user tell the computer what to do
+      and how to do it.
+
+                                       3]]></page><page Index="5"><![CDATA[Chapter 1: Introduction
+Today's GUIs have expanded basic functionalities to
+support not only graphics but also dimensions, color,
+height, video and highly dynamic interaction. Modem
+user interfaces can simulate a very realistic view of a real,
+three dimensional world.
+
+1.2- Evolution of Human and Machine Interaction
+The primary means of communication with computers
+until recently has been through command based
+interfaces. In command interfaces, users have to learn a
+large set of commands to get their job(s) done. In early
+computer systems paper tapes, cards and batch jobs were
+the primary means of communicating these commands to
+the computers. Later, time-sharing systems allowed the
+use of CRT terminals to interact/communicate with the
+computer. These early systems were heavily burdened by
+users trying to share precious computer resources such as
+CPU and peripherals.
+
+The batch systems and time sharing led to command-
+driven user interfaces. Users had to save commands and
+
+                                       4]]></page><page Index="6"><![CDATA[Chapter 1: Introduction
+options or consult a large set of user manuals. The early
+mainframe and minicomputer systems required a large set
+of instruction manuals on how to use the system. In some
+systems, meaningful terms were used for command
+names to help the end-user. But in other systems the end-
+user had to save several sequences of keystrokes to
+accomplish certain tasks.
+
+Early users of computes were engineers and what we now
+
+call expert users; users that had a lot of interest in
+
+knowing more about the computer systems and the
+
+technology. Command lie interfaces were acceptable by
+
+the majority of these users. In the 1970s, computers were
+
+introduced to a new class of users: secretaries, managers
+
+and non-technical people. These new users were less
+
+interested in learning computer technology and more
+
+interested in getting their jobs done through the machine.
+
+The command based interfaces caused many of these new
+
+users to develop computer phobia. Imagine the thought of
+
+memorising commands made up of "Control-Alt-Del" to
+
+boot the system.
+
+                  5]]></page><page Index="7"><![CDATA[Chapter 1: Introduction
+To make life easier for the end-user, a large collection of
+devices have been invented to control, monitor and
+display information. The early (and still widely used)
+peripherals are the keyboard and the video terminal. But,
+it was not until the late 70s. Research projects at some
+universities led to the invention of pointing devices and
+windowing systems. The mouse and joystick were among
+some of the few pointing devices that were invented in
+this period. Also, research pioneers invented the notion of
+splitting the screen to allow multiple windows and direct
+manipulation of objects.
+
+In the 70s, researchers designed powerful new
+workstations armed with graphical user-interfaces. The
+basic assumption of these new workstations was that one
+user could have a powerful desktop computer totally
+dedicated to that user's task. Thus, the computer is not
+only used to perform the task, but can also provide a
+much more intuitive and easy-to-use environment.
+
+                                       6]]></page><page Index="8"><![CDATA[Chapter 1: Introduction
+Instead of memorizing commands to each stage, the user
+selects a command from a menu bar displaying a list of
+available commands.
+
+1.3- Human-Computer Interface
+The human-computer interface is that part of a software
+system that allows a user to enter, store, manipulate and
+retrieve data, and initiate commands. It enables
+communication between the user and the computer. The
+interface is an important factor contributing to the
+usability and to the first impression of a system.
+
+The human-computer interfaces have evolved over the
+years from command line data entry to the current
+generation of GUIs. On an IBM compatible personal
+computer (PC), the DOS interface is an example of a
+command line interface. A command line interface gives
+the user more opportunity to initiate and control the
+dialogue.
+
+Better interface was considered to be a requirement to
+achieve the increase in productivity that was being
+
+                                       7]]></page><page Index="9"><![CDATA[Chapter 1: Introduction
+promised through the use of computers. This awareness
+led to advances that made the interface more visual using
+techniques such as menus to ease the burden on users'
+memories. This style of interface, called a menu driven
+interface, can be developed into a hierarchical menu
+system, where the main menu leads to submenus that
+themselves may lead to sub-sub-menus, continuing down
+an indeterminate number of levels before the
+functionality of the program is available to the user.
+
+Although menu driven interfaces are easy for the
+developer to construct they are very restrictive to the user
+as the interface designer has to decide at the outset which
+options are to be accessed from which menus and in what
+sequence the options are to be presented.
+
+Interface technology has been evolving continuously. The
+current point and click GUI (Graphical User Interface) is
+adopted universally and is used in most applications.
+Applications typically used the elements of the GUl that
+came with the operating system then added their own
+
+                                       8]]></page><page Index="10"><![CDATA[Chapter 1: Introduction
+graphical user interface elements and ideas to make using
+a computer easier. Today, the GUI familiar to most of us
+in either the Mac or the Windows operating systems and
+their applications originated at the Xerox Palo Alto
+Research Laboratory in the late 1970s. Apple used it in
+their first Macintosh computers. Later, Microsoft used
+many of the same ideas in their first version of the
+Windows operating system for IBM-compatible PCs.
+Currently the most popular user interface is possibly the
+windows, icons, menus and pointer (WIMPS) style. This
+style of interface is used with Microsoft Windows, Apple
+computers, and X Windows, and has become very
+acceptable to wide variety of users.
+
+1.4- Graphical User Interface (GUI)
+The graphical user interface we use today originated in
+late 1970's at the Xerox Palo Alto research laboratory and
+utilizes computer graphics capabilities to make the
+applications easier to use. The primary interaction
+mechanism is some kind of pointing device that is the
+electronic equivalent to human hand. Commands and
+
+                                       9]]></page><page Index="11"><![CDATA[Chapter 1: Introduction
+actions are encapsulated within icons, thus making it easy
+to comprehend and use. These icons serve as the primary
+vehicle of interaction between applications and users.
+Basically there are two styles of interaction for graphical
+systems, "Direct Manipulation" and "Indirect
+Manipulation".
+
+As early as 1982 Shneiderman used the term "Direct
+Manipulation" to describe a style of interface that is
+designed as an extension of the real world. In this system
+graphical elements replicate real world objects and
+provide similar continuous visibility. However, Direct
+Manipulation might not be applicable in practice under
+certain circumstances.
+
+For example, a window's space might be too limited to
+provide enough space for all the objects. Typing
+sometimes may replace pointing. Nowadays, most
+window systems are a mix of both Direct and Indirect
+Manipulation.
+
+                                      10]]></page><page Index="12"><![CDATA[Chapter 1: Introduction
+1.5- Characteristics of GUI
+Compared to command line and event-driven systems, a
+GUI system has some characteristics that make it widely
+accepted and applied to increasingly many applications.
+ Sophisticated Visual Presentation
+Most GUI systems allow display of information in a
+variety of formats - drawings, color text, video, etc. Also,
+several controls are available to manage the presentation
+of information.
+ Object Orientation
+Current GUIs are designed and developed using the
+object-oriented programming model. The benefits of the
+model are ease of development, information sharing and
+extension. MS Windows 95 (and later versions) belongs
+to this class of interface. In Windows 95 there are several
+kinds of relationships called collections, constraints,
+composites, and containers.
+ Limited Control Options
+The user can manipulate only the currently visible
+window (i.e. the window that has the focus) and no other.
+
+                                      11]]></page><page Index="13"><![CDATA[Chapter 1: Introduction
+ Simple Interaction
+The user depends on a simple pointing device, a mouse in
+most cases, to interact with a graphical system. A
+complete action can be accomplished by point and click.
+ Multitasking
+It's very common that graphical systems process more
+than one task at the same time. The system can switch
+between multiple active tasks to maximize efficiency.
+ Easy Transfer of Data
+In the Microsoft windows system it is convenient to use
+the clipboard or drag and drop function to move objects
+between different applications.
+
+1.6- User Interface Design
+Designing a good user interface is always a complex
+task.It should be useful and reflect user's capabilities and
+respond to his or her specific needs. Better user interface
+design can achieve the very real benefits in increased
+productivity, decreased training time, decreased user
+errors, decreased development time, decreased customer
+support cost and increased sale that better user interfaces
+
+                                      12]]></page><page Index="14"><![CDATA[Chapter 1: Introduction
+can produce. Poor design is an expensive mistake.
+Because if the important features are not easily available
+to users, no matter how innovative or creative the
+technical solutions might be, they will be wasted.
+1.7- General Principals
+The major principles related the user interface include:
+1.7-1. Compatibility
+Compatibility includes several aspects, including the
+following:
+1.7-1.1. User Compatibility
+"Know the User" is the fundamental principle, from
+which all others derive. A very common assumption of
+developers is that all users are all alike. This error leads
+to conclusion that if an interface is fine to a few users, it
+will be good to all others. Another common assumption is
+that users feel and think like developers. It has been
+proved that users usually differ significantly from
+developers in motivation, sophistication, and needs. As a
+good interface designer, must know and understand
+
+                                      13]]></page><page Index="15"><![CDATA[Chapter 1: Introduction
+different aspects of users and adapt the interface to
+different needs.
+1.7-1.2. Task Compatibility
+The structure and flow of a system should match the task
+that user must do to perform the job. The organization of
+functions should allow easy transition between tasks.
+Therefore task-oriented style should be preferred to
+application oriented style.
+1.7-1.3. Product Compatibility
+More often than usual, users are already familiar with
+other graphical system or an earlier version of the new
+system. Designers should take their habits and
+expectation into account when designing a new system.
+Otherwise, users must start over to learn the new system
+from beginning. Compatibility across system can reduce
+learning time and errors significantly
+1.7-2. Consistency
+Consistency is very important because it permits people
+to reason by analogy and predict how to perform jobs
+even if they've never encountered them before.
+
+                                      14]]></page><page Index="16"><![CDATA[Chapter 1: Introduction
+Inconsistency in most cases increases learning
+requirements. Excess learning requirements are a barrier
+to people's achieving high performance, and they possibly
+influence their acceptance of the system. General design
+standards or guidelines can help to maintain design
+consistency. Since late 1980s, GUI industry and research
+organizations have developed many guideline documents.
+These documents specify how different controls of user
+interface behave and what they look like. They also help
+designers decide when to use various elements.
+1.7-3. Simplicity
+A complex interface is overwhelming and confusing to
+users. Unfortunately, many business applications are so
+big and complicated that designers find it very hard to
+provide corresponding complex functionality through a
+simple interface. There are several ways that can help in
+this situation, including the following:
+1.7-3.1. Layered Approach
+Present fundamentals to new users on first encounter and
+gradually introduce advanced functions on deeper layers.
+
+                                      15]]></page><page Index="17"><![CDATA[Chapter 1: Introduction
+The complexity in this way can be distributed in order of
+layers and it makes novices comfortable while
+introducing system components step by step.
+1.7-3.2. Defaults
+Defaults like the layered approach hide some advanced
+functions from novice so that they don't need to be
+burdened to make all decisions and can concentrate on
+fundamentals first.
+1.7-3.3. Simple Common Tasks
+Studies have proved that users often need to perform
+certain set of common tasks. Making common tasks
+simple increases the whole system's efficiency.
+1.7-4. Control
+People prefer to feel control over the system when they
+are interacting with a computer application. A tool-like
+interface is a good choice in that people find useful and
+easy to master. People easily can gain the feeling of
+control if a simple, consistent, and flexible interface is
+presented.
+
+                                      16]]></page><page Index="18"><![CDATA[Chapter 1: Introduction
+1.7-5. Flexibility
+Flexibility reflects system's capability to respond to users'
+needs. Different people have different needs based on
+their knowledge, experience, and preference. A well-
+designed interface accommodates these needs by
+providing variety of ways to access function and perform
+tasks. Interfaces that allow user tailoring and user
+selections provide more flexibility.
+1.8- Common Graphical User Interface Terms
+A list of commonly used terms with the graphical user
+interface (GUI) is presented in the following:
+ Pointing Devices
+Pointing devices allow users to point at different parts of
+the screen. Pointing devices can be used to invoke a
+command from a list of commands presented in a menu.
+They can also be used to manipulate objects on the screen
+by:
+- Selecting objects on the screen.
+- Moving objects around the screen.
+- Merging several objects into another object.
+
+                                      17]]></page><page Index="19"><![CDATA[Chapter 1: Introduction
+Since 1960s, a diverse set of tools have been used as
+pointing devices include the light pen, joystick, touch
+sensitive screen and the popularity of the mouse is due to
+optimal coordination of hand and easier tracking of the
+cursor on the screen.
+ Bit-Mapped Displays
+As memory chips get denser and cheaper, bit displays are
+replacing character-based display screens. Bit-mapped
+display made up of tiny dots (pixels) that are
+independently addressable and much finer resolution than
+character displays. Bit-mapped displays have advantages
+over character displays. One of the major advantages
+include graphic manipulation capabilities for vector and
+raster graphics, which present information in the final
+form on paper (also called WYSIWYG: What You See Is
+What You Get).
+ Windows
+When a screen is split into several independent regions,
+each one is called a window. Several applications can
+
+                                      18]]></page><page Index="20"><![CDATA[Chapter 1: Introduction
+display results simultaneously in different windows.
+Figure.1 presents a screen with two windows.
+
+               Fig.1: Screen with two window
+The end-user can switch from one application to another
+or share data between applications. Windowing systems
+have capabilities to display windows either tiled or over-
+lapped as shown in Figures 2 and 3. Users can organize
+the screen by resizing the window or moving related
+windows closer.
+
+                                      19]]></page><page Index="21"><![CDATA[Chapter 1: Introduction
+
+                     Fig.2 : Tiled Windows
+
+                 Fig.3 : Overlapped Windows
+
+                                      20]]></page><page Index="22"><![CDATA[Chapter 1: Introduction
+
+ Menus
+A menu displays a list of commands available within an
+application as shown in Figure.4. From this menu, the
+end-user can select operations such as File, Edit or
+Search. Instead of remembering commands at each stage,
+a menu can be used to provide a list of items. Each menu
+item can be either a word or an icon representing a
+command or a function. Menu item can be invoked by
+moving the cursor on the menu item and selecting the
+item by clicking the mouse. When a menu item is
+invoked it could cause other menus, called pull-down
+menus, to appear. Pull-down menus shown in Figure.5
+are used to present a group of related commands or
+options for a menu item. Figure 5 presents the File pull-
+down menu.
+
+                                      21]]></page><page Index="23"><![CDATA[Chapter 1: Introduction
+
+                        Fig.4 : Menu Bar
+
+                     Fig.5: Pull-down Menu
+
+                                      22]]></page><page Index="24"><![CDATA[Chapter 1: Introduction
+ Dialog Boxes
+Dialog boxes are used to collect information from the
+user or to present information to the user. For example,
+when printing a file, a dialog box is displayed to get
+additional information such as the number of copies and
+page numbers to be printed as shown in Figure.6.
+
+                        Fig.6: Dialog Box
+
+                                      23]]></page><page Index="25"><![CDATA[Chapter 1: Introduction
+ Icons
+Icons are used to present a symbolic representation of any
+system/user defined object such as a folder, file, book, ...
+etc. In the Figure.7, the desktop icons of the Windows
+operating system are displayed.
+
+                      Fig.7: Desktop Icons
+
+                                      24]]></page><page Index="26"><![CDATA[Chapter 1: Introduction
+1.9- Evaluation of User Interfaces
+In this section, we will be taking the examples of
+different User Interfaces and evaluating them on the basis
+of the quality measures.
+1.9-1. Electronic Mail
+Electronic mail (E-mail) systems are the most widely
+used interfaces of our time. Free as well as economically
+priced solutions to effective online communication are
+available. There is a wide range of E-mail Service
+Providers (ESPs). We will be studying a three of such
+ESPs and then evaluating the UIs presented in them.
+ Gmail Interface
+First of all we will be taking into account the Google
+Mail (Gmail) interface. We will move from one measure
+to another in order to determine whether it complies with
+the quality characteristics or not.
+1) Gmail homepage has the constant display of the status
+
+    of the byte increase in the storage space being
+    provided to the users. This enables the user to view
+
+                                      25]]></page><page Index="27"><![CDATA[Chapter 1: Introduction
+    the system status graph for the constant improvements
+    in the provided user space.
+
+2) All the UIs of Gmail are designed under the same
+    choice of consistent color schemes, font size, font
+    style, etc. Hence, there are no surprises to the user.
+
+3) During the operation of Gmail, there are many
+    possible scenarios in which varied errors can occur.
+    These errors include: delay in response, sign-in issues,
+    server conflict, … etc. In such a scenario, Gmail
+    provides fast and efficient error handling. For
+    example, if we take one particular scenario, in which
+    while there is a delay in getting response from the
+    server for sending email due to the slow speed of the
+    internet connection. The UI updates its status
+    periodically. This is done by displaying sending first
+    and then after a certain time, still working. This
+    particular feature lets the user know that the system is
+    actually working on the request, but, due to the slow
+    transfer of data, is unable to cater to the request
+    immediately.
+
+                                      26]]></page><page Index="28"><![CDATA[Chapter 1: Introduction
+4) Gmail interfaces are quickly loaded on browsers due
+
+    to the fact that they are designed in such a way that
+    they are not large in size. Therefore, they provide high
+    speed in loading. Another attractive and unique
+    feature that Gmail has is the provision of a much light
+    weight Hypertext Mark-up Language (HTML) view.
+    By utilizing this view, the users are able to view
+    information even if they are using a very slow internet
+    connection such as the conventional dial-up
+    connections on 56K modems. The HTML view is
+    much like the original view, and is much lighter and
+    faster.
+5) The Gmail interface displays simple menu options
+    that are spread in the column conspicuously located at
+    the left hand side of the inbox panel. Therefore,
+    locating the required options on Gmail is very easy
+    and simple for a user.
+6) Gmail provides detailed help options for all its
+    features. The help is a step by step guide for the
+    solution of the problems that the user is likely to face.
+
+                                      27]]></page><page Index="29"><![CDATA[Chapter 1: Introduction
+7) The Gmail interface uses less of color and more of
+
+    quality and speed. Although everything is not black
+    and white, but colors are appropriately utilized in such
+    a way that they are irritating for the eyes of a user.
+8) A user is able to find the relevant and significant
+    amount of information at relevant areas of Gmail UIs.
+    The related information is spread across the
+    concerned sections of pages which make it easy to
+    track and extract.
+9) Last but not least, the Gmail UIs represent user ease
+    and comfort along with fast and simple access to the
+    target utility.
+
+         Fig.8: A representation of Gmail Interface
+
+                                      28]]></page><page Index="30"><![CDATA[Chapter 1: Introduction
+ Yahoo Mail Interface
+The next ESP being analyzed is Yahoo Mail. This ESP is
+recognized of being one of the most widely used among
+people of varied backgrounds. In the subsequent points,
+the compliance of Yahoo Mail with the good UI design
+measures is studied.
+1) Yahoo Mail presents attractive outlook for the email
+
+    services. This includes placement of text and graphics
+    in such a manner that they are not irritating to the eyes
+    of the user.
+2) The Yahoo Mail’s new version, beta, is a heavier
+    version, with more details added to it. Therefore,
+    sometimes, it takes more time to load on slow internet
+    connections.
+3) The Yahoo Mail interface has a complicated way of
+    representing the required information. Nevertheless,
+    the information that is required by the user is easy to
+    find. This is due to the fact that the placement if
+    information is in the form of sets. With each relevant
+
+                                      29]]></page><page Index="31"><![CDATA[Chapter 1: Introduction
+    piece of information placed appropriately in its
+    respective set.
+
+4) Yahoo Mail provides multiple interfaces within the
+    same page. Its chat interface is adaptable and easy to
+    operate.
+
+5) All the Yahoo Mail interfaces for email utilities are
+    linked to each other. They seem related to each other
+    as they follow the same theme. The UI opens the new
+    option in a tab rather than a new window, therefore, it
+    becomes easy to select and manage options. But at the
+    same time, the drawback of loading pages gets
+    difficult to manage when the user selects a large
+    number of options to be opened in the window.
+
+     Fig.9: A Representation of Yahoo Mail Interface
+
+                                      30]]></page><page Index="32"><![CDATA[Chapter 1: Introduction
+ Hotmail Interface
+1) The new version of Hotmail called Live presented
+
+     many changes in the conventional Hotmail design.
+     The Hotmail UIs were designed to be much simpler
+     and easier to understand as compared to its earlier
+     versions.
+2) There were many graphical features added to the UIs
+     of Hotmail, with large advertisements being the most
+     prominent. However, with the increase in the
+     graphical features, it becomes more and more
+     difficult for a user to access the required information
+     on slow speed internet.
+3) The UI presented simple and easy to access design of
+     menus and options for emailing utility. It was more
+     or less like the design of earlier email applications
+     built by Microsoft, namely Outlook Express &
+     Microsoft Outlook.
+4) The Hotmail UIs are designed in such a way that they
+     all seem to the part of the same system running
+     behind them. Therefore, a user knows what he is
+
+                                      31]]></page><page Index="33"><![CDATA[Chapter 1: Introduction
+     going to find even if he clicks or selects to use
+     multiple options.
+
+5) Hotmail has an effective feedback system. Even while
+     the new version was still in the testing phase,
+     vigorous actions were taken against the user
+     feedbacks. Individual importance was given to the
+     comments and suggestions that were given by the
+     user. So that there is a constant involvement of the
+     user in designing of an ESP that the users are looking
+     for.
+
+6) The Hotmail UIs have a range of colors that are soft
+     combinations that have soothing effect on the eyes.
+     The UIs are not created by using high contrasts so
+     that the user feels comfort in utilizing the offered
+     services.
+
+7) Hotmail displays a range of help topics that are given
+     to the user for guidance in case of an ambiguity. The
+     information is easy to use and properly focused on
+     the required field.
+
+                                      32]]></page><page Index="34"><![CDATA[Chapter 1: Introduction
+       Fig.10: A Representation of Hotmail Interface
+
+                                      33]]></page></pages></Search>
